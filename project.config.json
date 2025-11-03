@@ -1,0 +1,15 @@
+{
+  "description": "打卡日记",
+  "packOptions": {
+    "ignore": []
+  },
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true
+  },
+  "compileType": "miniprogram",
+  "libVersion": "2.32.0",
+  "appid": "touristappid",
+  "projectname": "打卡日记"
+}

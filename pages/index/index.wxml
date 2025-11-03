@@ -1,0 +1,43 @@
+<!-- 右上角积分 -->
+<view class="score-badge">{{score}}</view>
+
+<!-- 年月切换栏 -->
+<view class="nav-bar">
+  <button plain size="mini" bindtap="prevMonth">‹</button>
+  <picker mode="date" fields="month" bindchange="onPickerChange">
+    <view class="title">{{year}}年{{month}}月</view>
+  </picker>
+  <button plain size="mini" bindtap="nextMonth">›</button>
+</view>
+
+<!-- 星期栏 -->
+<view class="weekday-bar">
+  <text>日</text><text>一</text><text>二</text><text>三</text><text>四</text><text>五</text><text>六</text>
+</view>
+
+<!-- 日历 -->
+<view class="calendar-box">
+  <block wx:for="{{calendar}}" wx:key="week">
+    <view class="week-row">
+      <view wx:for="{{item}}" wx:key="ts" class="day-cell"
+            bindtap="onDayTap" data-ts="{{item.ts}}">
+        <text class="day-text {{item.signed?'signed':''}} {{item.isToday?'today':''}}">{{item.date}}</text>
+      </view>
+    </view>
+  </block>
+</view>
+
+<!-- 签到按钮 -->
+<button type="primary" bindtap="sign" disabled="{{signedToday}}" class="sign-btn">
+  {{signedToday?'已签到':'签到 +2'}}
+</button>
+
+<!-- 原打卡列表（保留） -->
+<view wx:for="{{records}}" wx:key="id" class="card">
+  <view class="card-text">{{item.text}}</view>
+  <view class="card-date">{{item.date}}</view>
+  <button size="mini" type="warn" bindtap="onDelete" data-id="{{item.id}}">删除</button>
+</view>
+
+<!-- 回到今天 -->
+<view class="back-today" bindtap="backToday" style="position: fixed; left: 634rpx; top: 1027rpx">今</view>

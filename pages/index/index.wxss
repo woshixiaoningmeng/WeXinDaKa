@@ -1,0 +1,47 @@
+.score-badge{
+  position: fixed;
+  top: 20rpx;
+  right: 30rpx;
+  background: #07c160;
+  color: #fff;
+  padding: 6rpx 18rpx;
+  border-radius: 20rpx;
+  font-size: 26rpx;
+  z-index: 10;
+}
+.nav-bar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  margin: 20rpx;
+  padding: 20rpx 30rpx;
+  border-radius: 12rpx;
+  box-shadow: 0 2rpx 8rpx rgba(0,0,0,.05);
+}
+.nav-bar .title{font-size: 32rpx}
+.weekday-bar{display: flex;text-align: center;background: #fff;margin: 0 20rpx}
+.weekday-bar text{flex: 1;font-size: 24rpx;color: #666;padding: 14rpx 0}
+.calendar-box{background: #fff;margin: 0 20rpx 20rpx;border-radius: 12rpx}
+.week-row{display: flex}
+.day-cell{flex: 1;padding: 20rpx 0;text-align: center}
+.day-text{width: 64rpx;height: 64rpx;line-height: 64rpx;display: inline-block;border-radius: 50%}
+.day-text.signed{background: #07c160;color: #fff}
+.day-text.today{border: 2rpx solid #fa5151}
+.sign-btn{margin: 30rpx 20rpx}
+
+.back-today{
+  position: fixed;
+  right: 30rpx;
+  bottom: 120rpx;          /* 高于签到按钮一点 */
+  width: 90rpx;
+  height: 90rpx;
+  line-height: 90rpx;
+  text-align: center;
+  border-radius: 50%;
+  background: #07c160;
+  color: #fff;
+  font-size: 32rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0,0,0,.2);
+  z-index: 20;
+}

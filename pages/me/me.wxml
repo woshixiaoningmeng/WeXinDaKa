@@ -1,0 +1,3 @@
+<view class="container">
+  <text>当前积分：{{score}}</text>
+</view>

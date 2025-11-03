@@ -1,0 +1,8 @@
+textarea{
+  width: 100%;
+  min-height: 300rpx;
+  padding: 20rpx;
+  border: 1rpx solid #ddd;
+  border-radius: 8rpx;
+  box-sizing: border-box;
+}
